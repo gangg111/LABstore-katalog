@@ -76,6 +76,19 @@
       ]
     },
     {
+      "package": "com.qnnprobe",
+      "name": "Reverb",
+      "repo": "gangg111/Reverb",
+      "category": "Multimedia",
+      "summary": "Mowa z tekstu i klonowanie głosu w ułamku sekundy, w całości na NPU",
+      "description": "Zamiana tekstu na mowę w 7 językach (polski, angielski, niemiecki, francuski, hiszpański, włoski, portugalski) z 16 gotowymi głosami albo głosem sklonowanym z kilku sekund własnego nagrania. Model Reverb-TTS liczy się na NPU Hexagon przez natywny program Qualcomm QNN, bez internetu. Liczby, daty i kwoty są automatycznie zamieniane na słowa. Wymaga telefonu ze Snapdragon 8 Elite. Model Reverb-TTS: Software Mansion, licencja CC BY-NC 4.0 (tylko do użytku niekomercyjnego).",
+      "icon": "icons/reverb.png",
+      "screenshots": [
+        "screenshots/reverb-1.jpg"
+      ],
+      "apk": "reverb.apk"
+    },
+    {
       "package": "com.gangg111.sklep",
       "name": "LABstore",
       "repo": "gangg111/Sklep",

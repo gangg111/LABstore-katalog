@@ -89,6 +89,35 @@
       "apk": "reverb.apk"
     },
     {
+      "package": "com.dklab.neshub.open",
+      "name": "NES Hub",
+      "repo": "gangg111/neshub",
+      "category": "Gry",
+      "summary": "Gry NES z własnych kartridży, z półką i konsolą w 3D",
+      "description": "Półka z kartridżami, konsola w 3D i emulator NES w jednej aplikacji. Gier nie ma w środku: dodajesz własne zrzuty kartridży (.nes), a hub sam robi z nich naklejkę i podgląd. Przyjmuje tylko gry, które zna (22 tytuły). Dla nich ma modyfikacje, np. życia i nieśmiertelność, oraz poprawki spowolnień. Do tego gra we dwoje przez Wi-Fi, zapisy, cofanie, obraz jak na starym telewizorze i obsługa pada. Działa w poziomie i na rozłożonym ekranie.",
+      "icon": "icons/neshub.png",
+      "banner": "banners/neshub.jpg",
+      "screenshots": [
+        "screenshots/neshub-1.jpg",
+        "screenshots/neshub-2.jpg",
+        "screenshots/neshub-3.jpg"
+      ]
+    },
+    {
+      "package": "com.dklab.sneshub.open",
+      "name": "SNES Hub",
+      "repo": "gangg111/sneshub",
+      "category": "Gry",
+      "summary": "Gry SNES z własnych kartridży, z półką i konsolą w 3D",
+      "description": "16-bitowy brat NES Huba. Gier nie ma w środku: dodajesz własne zrzuty kartridży (.sfc, .smc). Przyjmuje sześć gier, które zna: Disney's Aladdin, Alien 3, Stargate, The Addams Family, The Mask i Tiny Toon Adventures: Buster Busts Loose!, każdą z modyfikacjami, np. nieśmiertelnością. Do tego gra we dwoje przez Wi-Fi, zapisy, cofanie, obraz jak na starym telewizorze i obsługa pada. Działa w poziomie i na rozłożonym ekranie. Emulator Snes9x: tylko do użytku niekomercyjnego.",
+      "icon": "icons/sneshub.png",
+      "banner": "banners/sneshub.jpg",
+      "screenshots": [
+        "screenshots/sneshub-1.jpg",
+        "screenshots/sneshub-2.jpg"
+      ]
+    },
+    {
       "package": "com.gangg111.sklep",
       "name": "LABstore",
       "repo": "gangg111/Sklep",

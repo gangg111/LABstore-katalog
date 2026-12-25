@@ -15,3 +15,8 @@ pl.artur.adownloader_2	adownloader-6	Konta premium	Dodaj konta premium hostingó
 pl.artur.imageenhancer_0	ai-image-enhancer-1	AI do zdjęć prosto w telefonie	Upscaling do ×8, wyostrzanie, odszumianie i poprawa twarzy bez wysyłania zdjęć do sieci.	#0B2350	#7FB8FF
 pl.artur.imageenhancer_1	ai-image-enhancer-2	Usuń znak wodny	Zamaluj palcem niechciany fragment, a AI uzupełni obraz.	#0B2350	#7FB8FF	caly
 com.qnnprobe_0	reverb-1	Twój głos w ułamku sekundy	Mowa w 7 językach i klonowanie głosu, liczone w całości na NPU telefonu.	#1A1033	#B794FF
+ln_0	neshub-1	Twoje kartridże w telefonie	Dodaj własny zrzut gry, włóż kartridż do konsoli i graj.	#3A0E16	#FF8A80	caly
+ln_1	neshub-2	Regał na całą kolekcję	Hub sam robi naklejkę i podgląd z Twojego pliku .nes.	#3A0E16	#FF8A80	caly
+ln_2	neshub-3	Gra we dwoje	Dwa telefony przez Wi-Fi albo Wi-Fi Direct, bez internetu.	#3A0E16	#FF8A80	caly
+ls_0	sneshub-1	16 bitów w telefonie	Dodaj własny zrzut gry, włóż kartridż do konsoli i graj.	#1C1640	#B9A8FF	caly
+ls_1	sneshub-2	Regał na całą kolekcję	Hub sam robi naklejkę i podgląd z Twojego pliku .sfc.	#1C1640	#B9A8FF	caly

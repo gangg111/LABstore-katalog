@@ -61,7 +61,7 @@ def main(src, out, title, sub, bg, accent, full=""):
     shot = Image.open(src).convert("RGB")
     b = 22
     py = y + 60 if full else max(y + 60, 600)
-    sw = 740
+    sw = 940 if shot.width > shot.height else 740  # szeroki = appka pozioma / rozlozony ekran
     if full:  # caly telefon miesci sie nad dolna krawedzia
         sw = min(sw, round((H - py - 70 - 2 * b) * shot.width / shot.height))
     sh = round(shot.height * sw / shot.width)

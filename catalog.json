@@ -94,7 +94,7 @@
       "repo": "gangg111/neshub",
       "category": "Gry",
       "summary": "Gry NES z własnych kartridży, z półką i konsolą w 3D",
-      "description": "Półka z kartridżami, konsola w 3D i emulator NES w jednej aplikacji. Gier nie ma w środku: dodajesz własne zrzuty kartridży (.nes), a hub sam robi z nich naklejkę i podgląd. Przyjmuje tylko gry, które zna (22 tytuły). Dla nich ma modyfikacje, np. życia i nieśmiertelność, oraz poprawki spowolnień. Do tego gra we dwoje przez Wi-Fi, zapisy, cofanie, obraz jak na starym telewizorze i obsługa pada. Działa w poziomie i na rozłożonym ekranie.",
+      "description": "Półka z kartridżami, konsola w 3D i emulator NES w jednej aplikacji. Gier nie ma w środku: dodajesz własne zrzuty kartridży (.nes), a hub sam robi z nich naklejkę i podgląd. Przyjmuje tylko gry, które zna (27 tytułów). Dla nich ma modyfikacje, np. życia i nieśmiertelność, oraz poprawki spowolnień. Do tego gra we dwoje przez Wi-Fi, zapisy, cofanie, obraz jak na starym telewizorze i obsługa pada. Działa w poziomie i na rozłożonym ekranie.",
       "icon": "icons/neshub.png",
       "banner": "banners/neshub.jpg",
       "screenshots": [
